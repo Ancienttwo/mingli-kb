@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mingli KB Governance"
+  short_description: "Govern Mingli vault evidence and promotion"
+  default_prompt: "Use $mingli-kb-governance to review a Mingli knowledge vault change and decide whether notes can be promoted, downgraded, or need verification."

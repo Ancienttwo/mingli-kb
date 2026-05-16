@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mingli Source Ingest"
+  short_description: "Capture tweets, videos, and transcripts as sources"
+  default_prompt: "Use $mingli-source-ingest to capture a tweet, thread, video, or transcript into a provenance-safe Mingli raw source note and manifest."
